@@ -1,4 +1,3 @@
-
 import translations from "../translations/translations.js";
 
 function Footer({ language }) {
@@ -13,8 +12,7 @@ function Footer({ language }) {
         </a>
 
         <p>
-          © {currentYear} Riccardo Piacentini.
-          {t.copyright}
+          © {currentYear} Riccardo Piacentini. {t.copyright}
         </p>
 
         <a href="#home" className="back-to-top">
